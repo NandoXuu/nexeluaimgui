@@ -1,0 +1,15 @@
+[package]
+name = "nexeluaimgui"
+version = "0.1.0"
+author = "NandoXuu"
+description = "Lua scripting bridge for the Dear ImGui instance embedded in nEXE GUI."
+
+[build]
+type = "source"
+
+[platform]
+os = "any"
+architecture = "any"
+abi = "any"
+
+[dependencies]
